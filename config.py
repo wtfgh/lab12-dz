@@ -1,4 +1,4 @@
-APP_NAME = "Simple Calculator"
+APP_NAME = "Calculator"
 APP_VERSION = "1.0.0"
 DEBUG_MODE = True
 
