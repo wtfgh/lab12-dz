@@ -26,9 +26,9 @@ def main():
     
     while True:
         try:
-            operation = input("\nEnter operation (or 'quit' to exit): ").lower()
+            operation = input("\nEnter operation (or 'exit' to exit): ").lower()
             
-            if operation == 'quit':
+            if operation == 'exit':
                 print(" Goodbye! ")
                 break
                 
