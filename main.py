@@ -29,7 +29,7 @@ def main():
             operation = input("\nEnter operation (or 'quit' to exit): ").lower()
             
             if operation == 'quit':
-                print("Goodbye!")
+                print(" Goodbye! ")
                 break
                 
             if operation not in OPERATIONS:
