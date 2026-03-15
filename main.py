@@ -12,6 +12,13 @@ def add(a, b):
 def subtract(a, b):
     return a - b
 
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    return a / b
 
 def main():
     print(f"{Fore.GREEN}=== {APP_NAME} v{APP_VERSION} ==={Style.RESET_ALL}")
@@ -36,7 +43,10 @@ def main():
                 result = add(a, b)
             elif operation == 'subtract':
                 result = subtract(a, b)
-
+            elif operation == 'multiply':
+                result = multiply(a, b)
+            elif operation == 'divide':
+                result = divide(a, b)
             
             # Display result
             symbol = get_operation_symbol(operation, OPERATIONS)
