@@ -22,7 +22,7 @@ def divide(a, b):
 
 def main():
     print(f"{Fore.GREEN}=== {APP_NAME} v{APP_VERSION} ==={Style.RESET_ALL}")
-    print(f"{Fore.YELLOW}Available operations: add, subtract, multiply, divide{Style.RESET_ALL}")
+    print(f"{Fore.YELLOW}Supported operations: add, subtract, multiply, divide{Style.RESET_ALL}")
     
     while True:
         try:
