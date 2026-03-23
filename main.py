@@ -6,6 +6,7 @@ from colorama import Fore, Style
 
 colorama.init()
 
+#функции
 def add(a, b):
     return a + b
 
@@ -20,6 +21,7 @@ def divide(a, b):
         raise ValueError("Cannot divide by zero")
     return a / b
 
+#основная
 def main():
     print(f"{Fore.GREEN}=== {APP_NAME} v{APP_VERSION} ==={Style.RESET_ALL}")
     print(f"{Fore.YELLOW}Supported operations: add, subtract, multiply, divide{Style.RESET_ALL}")
